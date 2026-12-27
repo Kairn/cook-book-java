@@ -45,6 +45,7 @@ time to time.
 4. 2-3 tree
 5. Red-black tree
 6. Linear probing hash table
+7. Skip list
 
 ### Cryptography :key:
 
